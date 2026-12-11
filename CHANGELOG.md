@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.1](https://github.com/imagekit-developer/imagekit-magento/compare/1.5.0...v1.5.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* fallback to Magento placeholder when product image is missing ([#22](https://github.com/imagekit-developer/imagekit-magento/issues/22)) ([41d171a](https://github.com/imagekit-developer/imagekit-magento/commit/41d171ab68be6f8651492e52c746c1cf31c26c95))
+
 ## [1.5.0](https://github.com/imagekit-developer/imagekit-magento/compare/1.4.2...v1.5.0) (2026-06-25)
 
 
