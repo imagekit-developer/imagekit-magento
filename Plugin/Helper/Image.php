@@ -62,10 +62,15 @@ class Image
         }
 
         $imagePath = $this->imageFile ?: $this->product->getData($helper->getType());
-        $imagePath = $imagePath ?? '';
+        if (!$imagePath || $imagePath === 'no_selection') {
+            return $originalMethod();
+        }
         $imagePath = ltrim($imagePath, '/');
         $imagePath = preg_replace('#^media/#', '', $imagePath);
         $imagePath = preg_replace('#^catalog/product/#', '', $imagePath);
+        if (!$imagePath) {
+            return $originalMethod();
+        }
         $image = sprintf('catalog/product/%s', $imagePath);
         $this->createTransformation($helper);
 
